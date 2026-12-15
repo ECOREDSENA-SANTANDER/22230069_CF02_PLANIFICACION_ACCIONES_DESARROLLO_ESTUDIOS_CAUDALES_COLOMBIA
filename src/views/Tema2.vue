@@ -223,53 +223,53 @@
             th.bg4.text-izq Valor total (COP)
         tbody
           tr.bg3
-            td #[b Director del proyecto]
+            td Director del proyecto
             td.text-center Día
             td.text-center 20
             td.text-center $900.000
             td.text-center $18.000.000
           tr
-            td #[b Hidrólogo]
+            td Hidrólogo
             td.text-center Día
             td.text-center 25
             td.text-center $700.000
             td.text-center $17.500.000
           tr.bg3
-            td #[b Profesional en SIG]
+            td Profesional en SIG
             td.text-center Día
             td.text-center 15
             td.text-center $550.000
             td.text-center $8.250.000
           tr
-            td #[b Campañas de campo]
+            td Campañas de campo
             td.text-center Jornada
             td.text-center 6
             td.text-center $2.000.000
             td.text-center $12.000.000
           tr.bg3
-            td #[b Transporte y viáticos]
+            td Transporte y viáticos
             td.text-center Global
             td.text-center 1
             td.text-center $8.000.000
             td.text-center $8.000.000
           tr
-            td #[b Procesamiento de información]
+            td Procesamiento de información
             td.text-center Global
             td.text-center 1
             td.text-center $10.000.000
             td.text-center $10.000.000
           tr.bg3
-            td #[b Elaboración del informe]
+            td Elaboración del informe
             td.text-center Global
             td.text-center 1
             td.text-center $5.000.000
             td.text-center $5.000.000
           tr
-            td #[b Total estimado]
+            td Total estimado
             td.text-center -
             td.text-center -
             td.text-center -
-            td.text-center #[b $78.750.000]
+            td.text-center $78.750.000
     p La presentación del presupuesto debe estar alineada con el cronograma de actividades y permitir identificar la distribución de los recursos financieros a lo largo de las distintas fases del estudio.
 
 

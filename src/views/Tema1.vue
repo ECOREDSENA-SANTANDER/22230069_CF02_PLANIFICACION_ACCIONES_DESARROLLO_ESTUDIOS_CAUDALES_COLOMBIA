@@ -53,49 +53,49 @@
             .col-8
               img(src='@/assets/curso/temas/t1/1.svg' alt='')
           h4.text-center Organización de las actividades
-          p.text-center Establecer las etapas del estudio y su secuencia de ejecución.
+          p.text-izq Establecer las etapas del estudio y su secuencia de ejecución.
 
         .tarjeta.bgtar.p-4
           .row.justify-content-center.mb-3
             .col-8
               img(src='@/assets/curso/temas/t1/2.svg' alt='')
           h4.text-center Asignación de responsabilidades
-          p.text-center Definir las funciones del personal técnico y de los demás actores involucrados.
+          p.text-izq Definir las funciones del personal técnico y de los demás actores involucrados.
 
         .tarjeta.bgtar.p-4
           .row.justify-content-center.mb-3
             .col-8
               img(src='@/assets/curso/temas/t1/3.svg' alt='')
           h4.text-center Gestión de recursos
-          p.text-center Determinar los recursos humanos, financieros, tecnológicos y logísticos necesarios.
+          p.text-izq Determinar los recursos humanos, financieros, tecnológicos y logísticos necesarios.
 
         .tarjeta.bgtar.p-4
           .row.justify-content-center.mb-3
             .col-8
               img(src='@/assets/curso/temas/t1/4.svg' alt='')
           h4.text-center Programación de tiempos
-          p.text-center Establecer los plazos de ejecución y los hitos de seguimiento, considerando los periodos hidrológicos requeridos para las campañas de campo.
+          p.text-izq Establecer los plazos de ejecución y los hitos de seguimiento, considerando los periodos hidrológicos requeridos para las campañas de campo.
 
         .tarjeta.bgtar.p-4
           .row.justify-content-center.mb-3
             .col-8
               img(src='@/assets/curso/temas/t1/5.svg' alt='')
           h4.text-center Gestión de riesgos
-          p.text-center Identificar posibles dificultades y definir medidas para prevenirlas o reducir sus efectos.
+          p.text-izq Identificar posibles dificultades y definir medidas para prevenirlas o reducir sus efectos.
 
         .tarjeta.bgtar.p-4
           .row.justify-content-center.mb-3
             .col-8
               img(src='@/assets/curso/temas/t1/6.svg' alt='')
           h4.text-center Seguimiento y control
-          p.text-center Establecer mecanismos para verificar el avance de las actividades y el cumplimiento de los objetivos.
+          p.text-izq Establecer mecanismos para verificar el avance de las actividades y el cumplimiento de los objetivos.
 
         .tarjeta.bgtar.p-4
           .row.justify-content-center.mb-3
             .col-8
               img(src='@/assets/curso/temas/t1/7.svg' alt='')
           h4.text-center Control de calidad y trazabilidad
-          p.text-center Definir criterios para revisar, documentar y respaldar la información y los productos generados.
+          p.text-izq Definir criterios para revisar, documentar y respaldar la información y los productos generados.
 
       .row.justify-content-start.mb-4(data-aos="zoom-in-left")
         .col-sm-12.col-lg-9
@@ -187,7 +187,7 @@
 
         .row.justify-content-center(titulo="Metodología")
           .col-md-11.mb-4.mb-md-0
-            p Establece los métodos, procedimientos, protocolos y criterios técnicos que se utilizarán para desarrollar el estudio. Su selección debe responder a los objetivos, las características del sistema hídrico y la disponibilidad y calidad de la información.
+            p Establece los métodos, procedimientos, protocolos y criterios técnicos que se utilizarán para desarrollar el estudio. Su selección debe responder a los objetivos, a las características del sistema hídrico, así como a la disponibilidad y calidad de la información.
 
         .row.justify-content-center(titulo="Responsables")
           .col-md-11.mb-4.mb-md-0
@@ -275,23 +275,23 @@
               th.bg4.text-izq Producto esperado
           tbody
             tr.bg3
-              td #[b 1. Planeación]
+              td 1. Planeación
               td Define los objetivos, el alcance geográfico y técnico, la metodología y los recursos necesarios. Incluye la revisión de antecedentes, el análisis normativo, la conformación del equipo interdisciplinario y la programación de las campañas de campo.
               td Plan de trabajo con actividades, responsables, cronograma, presupuesto y metodología definida.
             tr
-              td #[b 2. Recolección de información]
+              td 2. Recolección de información
               td Recopila datos hidrológicos, hidráulicos, ecológicos, geomorfológicos y socioeconómicos mediante la revisión de registros existentes y la realización de mediciones de campo, aforos, levantamientos topográficos e inventarios ambientales, según las necesidades del estudio.
               td Bases de datos, registros de campo, cartografía e información ambiental organizada y verificada.
             tr.bg3
-              td #[b 3. Procesamiento y análisis]
+              td 3. Procesamiento y análisis
               td Organiza y valida los datos recopilados. Comprende el análisis estadístico de series hidrológicas, la caracterización hidráulica, la modelación cuando corresponda y la evaluación de la información ecológica. Se pueden utilizar herramientas como HEC-RAS, HEC-HMS, QGIS, ArcGIS, R y Python, según los requerimientos técnicos.
               td Resultados de análisis, modelos, mapas temáticos y caracterizaciones técnicas del sistema hídrico.
             tr
-              td #[b 4. Interpretación de resultados]
+              td 4. Interpretación de resultados
               td Integra los resultados hidrológicos, hidráulicos y ecológicos para evaluar el comportamiento del sistema hídrico, los requerimientos del ecosistema y los posibles efectos de las alteraciones del régimen de caudales. Con base en esta evaluación, se establece el régimen de caudal ambiental recomendado.
               td Propuesta técnicamente justificada del régimen de caudal ambiental y recomendaciones para su implementación y seguimiento.
             tr.bg3
-              td #[b 5. Elaboración del informe técnico]
+              td 5. Elaboración del informe técnico
               td Consolida la metodología, las fuentes de información, los análisis realizados y los resultados obtenidos. Incluye la presentación de tablas, mapas, gráficas, conclusiones y recomendaciones para la gestión del recurso hídrico.
               td Informe técnico final con sus anexos y soportes, que documenta los resultados y fundamenta las recomendaciones del estudio.
 
@@ -339,27 +339,27 @@
               th.bg4.text-izq Aplicación en los estudios de caudal ambiental
           tbody
             tr.bg3
-              td #[b Gestión de proyectos]
+              td Gestión de proyectos
               td Microsoft Project y ProjectLibre.
               td Organizar actividades, asignar responsabilidades, elaborar cronogramas mediante diagramas de Gantt, gestionar recursos y controlar la ruta crítica.
               td Planificar las actividades técnicas, administrativas y logísticas, controlar los plazos y realizar seguimiento al avance del estudio.
             tr
-              td #[b Sistemas de Información Geográfica (SIG)]
+              td Sistemas de Información Geográfica (SIG)
               td QGIS y ArcGIS Pro.
               td Integrar, visualizar y analizar información espacial; delimitar cuencas y elaborar cartografía temática.
               td Analizar la red de drenaje, el uso del suelo, la cobertura vegetal, las estaciones hidrométricas y las áreas protegidas de la cuenca hidrográfica.
             tr.bg3
-              td #[b Modelación hidrológica e hidráulica]
+              td Modelación hidrológica e hidráulica
               td HEC-HMS y HEC-RAS.
               td Simular procesos de lluvia-escorrentía, estimar caudales y analizar variables hidráulicas, como profundidad, velocidad y áreas inundables.
               td Evaluar diferentes escenarios de caudal y analizar sus efectos sobre las condiciones físicas del cauce y el ecosistema acuático.
             tr
-              td #[b Análisis y procesamiento de datos]
+              td Análisis y procesamiento de datos
               td Microsoft Excel, R y Python.
               td Organizar bases de datos, realizar análisis estadísticos, generar gráficos, automatizar cálculos y procesar grandes volúmenes de información.
               td Procesar registros hidrológicos, identificar tendencias, analizar la variabilidad de los caudales y mejorar la precisión y reproducibilidad de los resultados.
             tr.bg3
-              td #[b Colaboración y comunicación]
+              td Colaboración y comunicación
               td Microsoft Teams, Google Drive y Trello.
               td Facilitar la comunicación, compartir y almacenar documentos, distribuir tareas y realizar seguimiento a las actividades programadas.
               td Coordinar el trabajo entre los profesionales del estudio, centralizar la información y favorecer el cumplimiento de las actividades y los plazos establecidos.

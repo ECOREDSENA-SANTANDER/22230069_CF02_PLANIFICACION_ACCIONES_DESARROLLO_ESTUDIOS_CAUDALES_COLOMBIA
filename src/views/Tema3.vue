@@ -105,40 +105,45 @@
             th.bg4.text-izq Producto esperado
         tbody
           tr.bg3
-            td #[b Recopilación de información hidrológica]
-            td Series históricas de caudal, registros de precipitación e información de estaciones hidrométricas.
-            td Hidrólogo.
-            td Bases de datos hidrológicas, hojas de cálculo y herramientas de consulta de información.
+            td Recopilación de información hidrológica
+            td Series históricas de caudal, registros de precipitación e información de estaciones hidrométricas
+            td Hidrólogo
+            td Bases de datos hidrológicas, hojas de cálculo y herramientas de consulta de información
             td 5 días
-            td Base de datos hidrológica organizada y documentada.
+            td Base de datos hidrológica organizada y documentada
           tr
-            td #[b Análisis de series hidrológicas]
-            td Registros de caudales diarios y mensuales, periodos de registro y datos de precipitación disponibles.
-            td Hidrólogo/
-            td #[i Software] estadístico, hojas de cálculo y herramientas de análisis de datos.
+            td Análisis de series hidrológicas
+            td Registros de caudales diarios y mensuales, periodos de registro y datos de precipitación disponibles
+            td Hidrólogo
+            td #[i Software] estadístico, hojas de cálculo y herramientas de análisis de datos
             td 4 días
-            td Análisis hidrológico de las series y caracterización preliminar del régimen de caudales.
+            td Análisis hidrológico de las series y caracterización preliminar del régimen de caudales
           tr.bg3
-            td #[b Caracterización hidráulica del cauce]
-            td Secciones transversales, geometría del cauce, niveles de agua, velocidades y demás parámetros hidráulicos disponibles.
-            td Ingeniero hidráulico y personal técnico de campo.
-            td GPS o GNSS, equipos topográficos, correntómetro o ADCP, según los requerimientos del estudio.
+            td Caracterización hidráulica del cauce
+            td Secciones transversales, geometría del cauce, niveles de agua, velocidades y demás parámetros hidráulicos disponibles
+            td Ingeniero hidráulico y personal técnico de campo
+            td GPS o GNSS, equipos topográficos, correntómetro o ADCP, según los requerimientos del estudio
             td 3 días
-            td Información geométrica e hidráulica del cauce.
+            td Información geométrica e hidráulica del cauce
           tr
-            td #[b Evaluación ecológica]
-            td Información sobre hábitats, comunidades biológicas, vegetación ribereña y ecosistemas asociados al sistema fluvial.
-            td Biólogo o ecólogo y auxiliares de campo, según las necesidades del estudio.
-            td Equipos de muestreo, instrumentos de medición y materiales para el registro de información biológica.
+            td Evaluación ecológica
+            td Información sobre hábitats, comunidades biológicas, vegetación ribereña y ecosistemas asociados al sistema fluvial
+            td Biólogo o ecólogo y auxiliares de campo, según las necesidades del estudio
+            td Equipos de muestreo, instrumentos de medición y materiales para el registro de información biológica
             td 5 días
-            td Diagnóstico ecológico del área de estudio.
+            td Diagnóstico ecológico del área de estudio
           tr.bg3
-            td #[b Integración de resultados]
-            td Resultados hidrológicos, hidráulicos y ecológicos, información geográfica y datos sobre los usos del agua.
-            td Equipo interdisciplinario.
-            td #[i Software] SIG, hojas de cálculo y herramientas de procesamiento y visualización de datos.
+            td Integración de resultados
+            td Resultados hidrológicos, hidráulicos y ecológicos, información geográfica y datos sobre los usos del agua
+            td Equipo interdisciplinario
+            td #[i Software] SIG, hojas de cálculo y herramientas de procesamiento y visualización de datos
             td 4 días
-            td Análisis integrado de los componentes del estudio y propuesta técnica de caudal ambiental.
+            td Análisis integrado de los componentes del estudio y propuesta técnica de caudal ambiental
+
+
+
+
+
 
 
 
